@@ -231,7 +231,8 @@ The implementation is a research-inspired adaptation rather than an exact reprod
 
 ## Author
 
-**Himanshu Sharma**
+**Harsh Mane**
+**Electronics and Telecommunication Engineering**
 
 Final-Year B.Tech Research Project
 
