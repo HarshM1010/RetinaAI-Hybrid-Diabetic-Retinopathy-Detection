@@ -1,0 +1,183 @@
+
+/* ==================================
+   RETINAAI GLOBAL STYLING
+   ================================== */
+
+.block-container {
+    max-width: 1450px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+[data-testid="stAppViewContainer"] {
+    background: #F4F7FB;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background: #13283C;
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #E0EAF2;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: #344C60;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    letter-spacing: -0.5px;
+}
+
+/* Metric cards */
+
+[data-testid="stMetric"] {
+    background: #FFFFFF;
+    border: 1px solid #DFE7EF;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(20, 47, 66, 0.04);
+}
+
+[data-testid="stMetricValue"] {
+    color: #147E82;
+    font-weight: 700;
+}
+
+/* Hero section */
+
+.retina-hero {
+    background: linear-gradient(
+        115deg,
+        #10283C 0%,
+        #145365 55%,
+        #168C91 100%
+    );
+
+    padding: 38px;
+    border-radius: 20px;
+    margin-bottom: 28px;
+}
+
+.retina-hero h1 {
+    color: #FFFFFF;
+    font-size: 42px;
+    margin: 8px 0;
+}
+
+.retina-hero p {
+    color: #D6E6EB;
+    font-size: 16px;
+    max-width: 750px;
+}
+
+.hero-eyebrow {
+    color: #8FE4D4;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* General cards */
+
+.retina-card {
+    background: #FFFFFF;
+    border: 1px solid #DFE7EF;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 15px;
+}
+
+.retina-card h3 {
+    margin-top: 0;
+}
+
+/* Buttons */
+
+.stButton > button {
+    border-radius: 10px;
+    min-height: 44px;
+    font-weight: 600;
+}
+
+.stDownloadButton > button {
+    border-radius: 10px;
+    min-height: 42px;
+}
+
+/* Images */
+
+[data-testid="stImage"] img {
+    border-radius: 12px;
+}
+
+/* Tables */
+
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Upload area */
+
+[data-testid="stFileUploaderDropzone"] {
+    background: #FFFFFF;
+    border: 2px dashed #AEC7D2;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+/* Prediction card */
+
+.prediction-card {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #DDE7EE;
+    padding: 24px;
+    margin-bottom: 16px;
+}
+
+.prediction-caption {
+    color: #60798B;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Footer */
+
+.retina-footer {
+    border-top: 1px solid #D9E4EC;
+    margin-top: 40px;
+    padding-top: 18px;
+    color: #667E90;
+    font-size: 13px;
+}
+
+/* Improved sidebar contrast */
+
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+    color: #B8CBD9 !important;
+}
+
+[data-testid="stSidebar"] label p {
+    color: #E5EFF6 !important;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 8px;
+}
+
+[data-testid="stSidebar"] h1 {
+    font-size: 30px;
+    font-weight: 700;
+}

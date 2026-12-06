@@ -1,0 +1,16 @@
+{
+    "seed": 42,
+    "resnet": "resnet50",
+    "preprocessing": "morphology",
+    "image_size": 224,
+    "kernel_size": 9,
+    "batch_size": 16,
+    "max_images": null,
+    "augment_per_image": 2,
+    "apso": {
+        "particles": 20,
+        "iterations": 25,
+        "max_samples": 3708,
+        "feature_penalty": 0.02
+    }
+}

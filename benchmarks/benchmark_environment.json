@@ -1,0 +1,12 @@
+{
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+    "python": "3.13.12",
+    "torch": "2.15.0+cpu",
+    "scikit_learn": "1.6.1",
+    "numpy": "2.5.5",
+    "torch_threads": 10,
+    "cuda_available": false,
+    "warmup_runs": 3,
+    "repeats_per_image": 5
+}

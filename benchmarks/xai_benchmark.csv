@@ -1,0 +1,3 @@
+method,device,patch_size,stride,evaluated_windows,predicted_grade,generation_seconds,windows_per_second
+Standard,cpu,32,16,169,2,13.972558600013144,12.095136247976875
+Foreground-restricted,cpu,24,8,600,2,55.46034970000619,10.81853979005713

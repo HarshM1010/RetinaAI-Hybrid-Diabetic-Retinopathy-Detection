@@ -1,0 +1,6 @@
+actual_grade,V3_prediction,V6_prediction,V3_correct,V6_correct,agreement,V3_seconds,V6_seconds
+0,0,0,True,True,True,0.1742,0.1825
+1,1,4,True,False,False,0.1255,0.1192
+2,2,2,True,True,True,0.1122,0.133
+3,3,2,True,False,False,0.1228,0.1171
+4,2,3,False,False,False,0.1093,0.1008

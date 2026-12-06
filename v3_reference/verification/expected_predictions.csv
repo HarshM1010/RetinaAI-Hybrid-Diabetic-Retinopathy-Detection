@@ -1,0 +1,6 @@
+filename,actual_grade,expected_prediction
+grade_0.png,0,0
+grade_1.png,1,1
+grade_2.png,2,2
+grade_3.png,3,3
+grade_4.png,4,2

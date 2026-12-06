@@ -1,0 +1,61 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Generated archives
+*.zip
+*.tar
+*.tar.gz
+
+# Large datasets and feature caches
+data/raw/
+data/processed/
+data/cached_v6/
+features/
+**/features/
+**/cached_v6/
+
+# Temporary application backups
+app_backup*.py
+
+# User-generated files
+uploads/
+generated_reports/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
